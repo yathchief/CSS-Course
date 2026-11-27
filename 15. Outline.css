@@ -1,0 +1,148 @@
+/*All CSS Outline Properties*/
+/*
+Property----------Description
+outline	        A shorthand property for setting outline-width, outline-style, and outline-color in one declaration
+outline-color	Sets the color of an outline
+outline-offset	Specifies the space between an outline and the edge or border of an element
+outline-style	Sets the style of an outline
+outline-width	Sets the width of an outline
+*/
+
+
+/*CSS Outline*/
+/*Outline*/
+p {
+  border: 2px solid black;
+  outline: #4CAF50 solid 10px;
+  margin: auto;  
+  padding: 20px;
+  text-align: center;
+}
+
+/*The outline-style Property*/
+p.dooted {outline-style: dotted;}
+p.dashed {outline-style:dashed;}
+p.solid {outline-style: solid;}
+p.double {outline-style: double;}
+p.groove {outline-style: groove;}
+p.ridge {outline-style: ridge;}
+p.inset {outline-style: inset;}
+p.outset {outline-style: outset;}
+
+/*CSS Outline Width*/
+/*Outline Width*/
+p {
+  padding: 5px;
+  outline-style: solid;
+  outline-color: green;
+}
+
+p.ex1 {
+  outline-width: thin;
+}
+
+p.ex2 {
+  outline-width: medium;
+}
+
+p.ex3 {
+  outline-width: thick;
+}
+
+p.ex4 {
+  outline-width: 8px;
+}
+
+/*CSS Outline Color*/
+/*Outline Color*/
+p {
+  border: 1px solid black;
+  padding: 5px;
+}
+
+p.ex1 {
+  outline-style: solid;
+  outline-color: red;
+}
+
+p.ex2 {
+  outline-style: dotted;
+  outline-color: blue;
+}
+
+p.ex3 {
+  outline-style: outset;
+  outline-color: green;
+}
+
+p.ex4 {
+  outline-style: solid;
+  outline-color: invert;
+}
+
+/*HEX Values*/
+p.ex1 {
+    outline-style: solid;
+    outline-color: #ff0000;
+}
+
+/*RGB Values*/
+p.ex1 {
+    outline-style: solid;
+    outline-color: rgb(255, 0, 0);
+}
+
+/*HSL Values*/
+p.ex1 {
+    outline-style: solid;
+    outline-color: hsl(0, 100%, 50%);
+}
+
+/*CSS Outline Shorthand*/
+/*Outline - Shorthand property*/
+p.ex1{outline: dashed;}
+p.ex2{outline: dotted red;}
+p.ex3{outline: 10px solid blue;}
+p.ex4{outline: thick ridge red;}
+
+/*Outline With Rounded Corners*/
+p.ex1 {
+    outline: dashed;
+    border-radius: 10px;
+}
+p.ex2{
+    outline: dotted red;
+    border-radius: 10px;
+}
+p.ex3{
+    outline: 10px solid green;
+    border-radius: 10px;
+}
+p.ex4{
+    outline: thick ridge blue;
+    border-radius: 10px;
+}
+p.ex5{
+    outline: thick solid red;
+    border-radius: 10px;
+}
+
+/*Outline Offset*/
+/*Outline Offset*/
+p {
+    margin: 30px;
+    padding: 5px;
+    border: 10px solid black;
+    outline: 3px solid red;
+    outline-offset: 15px;
+}
+
+/*Outline Offset with Negative Value*/
+p {
+    margin: 30px;
+    padding: 5px;
+    background: red;
+    border: 1px solid black;
+    outline: 3px solid yellow;
+    outline-offset: -5px;
+}

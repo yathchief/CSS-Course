@@ -1,0 +1,29 @@
+/*CSS Box Model*/
+/*Box Model*/
+div {
+    width: 300px;
+    border: 10px solid green;
+    padding: 50px;
+    margin: 20px;
+}
+
+/*Width and Height of an Element*/
+div {
+    width: 320px;
+    height: 50px;
+    padding: 10px;
+    border: 5cap solid gold;
+    margin: 0;
+}
+/*The calculation*/
+/*
+ 320px (width of content area)
++ 20px (left padding + right padding)
++ 10px (left border + right border)
+= 350px (total width)
+
+  50px (height of content area)
++ 20px (top padding + bottom padding)
++ 10px (top border + bottom border)
+= 80px (total height)
+*/

@@ -1,0 +1,63 @@
+/*Common display Values*/
+/*
+Value-----------Description
+inline	        Displays an element as an inline element
+block	        Displays an element as a block element
+contents	    Makes the container disappear, making its child elements children of the element the next level up in the DOM
+flex	        Displays an element as a block-level flex container
+grid	        Displays an element as a block-level grid container
+inline-block	Displays an element as an inline-level block container. The element itself is formatted as an inline element, but you can apply height, width, padding, and margin values
+none	        The element is completely hidden from the document flow (does not take up any space).
+*/
+/*CSS Display/Visibility Properties*/
+/*
+Property---------Description
+display         Specifies how an element should be displayed
+visibility	    Specifies whether or not an element should be visible
+*/
+
+
+/*CSS The display Property*/
+/*Override the Default Display Value*/
+li {
+    display: inline;
+}
+/*Override the Default Display Value(<span>)*/
+span {
+    display: block;
+}
+/*Override the Default Display Value(<a>)*/
+a {
+    display: block;
+}
+
+/*More Display Values*/
+p.ex1{display: none;}
+p.ex2{display: inline;}
+p.ex3{display: block;}
+p.ex4{display: inline-block;}
+p.ex5{display: flex;}
+p.ex6{display: grid;}
+
+/*CSS Hide Elements*/
+/*
+<style>
+#panel {
+    display: none;
+}
+</style>
+<script>
+function myfunction() {
+    document.getElementById("panel").style.display = "bolck";
+}
+</script>
+*/
+
+/*Hide an Element - Use display:none or visibility:hidden?*/
+h1.hidden {
+    display: none;
+}
+/*hide an element*/
+h1.hidden {
+    visibility: hidden;
+}

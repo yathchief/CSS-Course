@@ -1,0 +1,133 @@
+/*CSS Float Property*/
+/*
+Property--------Description
+float	        Specifies whether an element should float to the left, right, or not at all
+clear	Specifies what should happen with the element that is next to a floating element
+float	Specifies whether an element should float to the left, right, or not at all
+box-sizing	Defines how the width and height of an element are calculated: should they include padding and borders, or not
+*/
+
+/*CSS Float*/
+/*float: right Example*/
+img {
+    float: right;
+}
+
+/*float: left Example*/
+img {
+    float: left;
+}
+
+/*float: none Example*/
+img {
+    float: none;
+}
+
+/*Float Next To Each Other*/
+div {
+    float: left;
+    padding: 20px;
+}
+
+.div1 {
+    background: red;
+}
+
+.div2 {
+    background: green;
+}
+
+.div3 {
+    background: blue;
+}
+
+/*CSS clear and Clearfix Hack*/
+/*clear Property*/
+div1 {
+    float: left;
+}
+
+div2 {
+    clear: left;
+}
+
+/*Clearfix Hack*/
+.clearfix::after {
+    content: "";
+    clear: both;
+    display: table;
+}
+
+/*CSS Float Examples*/
+/*Create Equal Width Boxes*/
+* {
+    box-sizing: border-box;
+}
+.box {
+    float: left;
+    width: 33.33%;
+    padding: 50px;
+}
+
+/*Images Side By Side*/
+.img-container {
+    float: left;
+    width: 33.33%;
+    padding: 6px;
+}
+
+/*Create Boxes With Equal Heights*/
+.box {
+    height: 500px;
+}
+
+/*Navigation Menu*/
+/*
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #333;
+}
+
+li {
+  float: left;
+}
+
+li a {
+  display: inline-block;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+li a:hover {
+  background-color: #111;
+}
+
+.active {
+  background-color: red;
+}
+</style>
+</head>
+<body>
+
+<ul>
+  <li><a href="#home" class="active">Home</a></li>
+  <li><a href="#news">News</a></li>
+  <li><a href="#contact">Contact</a></li>
+  <li><a href="#about">About</a></li>
+</ul>
+
+</body>
+</html>
+
+
+
+*/

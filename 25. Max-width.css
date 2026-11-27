@@ -1,0 +1,19 @@
+/*Properties*/
+/*
+Property---------Description
+max-width	    Defines the maximum width of an element
+width	        Sets the width of an element
+*/
+
+/*CSS The max-width Property*/
+/*max-width Property*/
+div.ex1 {
+    width: 500px;
+    margin: auto;
+    border: 5px solid #ffffff;
+}
+div.ex2 {
+    max-width: 500px;
+    margin: auto;
+    border: 5px solid #ffffff;
+}

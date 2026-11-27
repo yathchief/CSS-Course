@@ -1,0 +1,68 @@
+/*CSS Property*/
+/*
+Property---------Description
+opacity	        Sets the opacity level for an element
+*/
+
+/*CSS Opacity*/
+/*Image Opacity*/
+img {
+    opacity: 0.5;
+}
+
+/*Opacity and :hover*/
+img {
+    opacity: 0.5;
+}
+img::hover {
+    opacity: 1.0;
+}
+/*Reversed Hover Effect*/
+img:hover {
+    opacity: 0.5;
+}
+
+/*Transparent Boxes*/
+div {
+    opacity: 0.3;
+}
+
+/*Transparency using background-color*/
+div {
+    background: rgba(4, 170, 109, 0.3);
+}
+
+/*Text in Transparent Box*/
+/*
+<html>
+<head>
+<style>
+div.background {
+  background: url(klematis.jpg) repeat;
+  border: 2px solid black;
+}
+
+div.transbox {
+  margin: 30px;
+  background-color: rgba(255, 255, 255, 0.6);
+  border: 1px solid black;
+}
+
+div.transbox p {
+  margin: 5%;
+  font-weight: bold;
+  color: #000000;
+}
+</style>
+</head>
+<body>
+
+<div class="background">
+  <div class="transbox">
+    <p>This is some text that is placed in the transparent box.</p>
+  </div>
+</div>
+
+</body>
+</html>
+*/

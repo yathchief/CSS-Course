@@ -1,0 +1,236 @@
+/*All CSS Font Properties*/
+/*
+Property------------Description
+font	            Sets all the font properties in one declaration
+font-family	        Specifies the font family for text
+font-size	        Specifies the font size of text
+font-style	        Specifies the font style for text
+font-variant	    Specifies whether or not a text should be displayed in a small-caps font
+font-weight	        Specifies the weight of a font
+*/
+
+
+/*CSS Fonts*/
+/*The CSS font-family Property*/
+.p1 {
+    font-family: 'Times New Roman', Times, serif;
+}
+.p2 {
+    font-family: Arial, Helvetica, sans-serif;
+}
+.p3 {
+    font-family: 'Lucida Console', 'Courier New', monospace;
+}
+
+/*CSS Web Safe Fonts*/
+/*Fallback Fonts*/
+p {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/*Arial (sans-serif)*/
+body {
+  font-family: Arial, sans-serif;
+}
+/*Verdana (sans-serif)*/
+body {
+  font-family: Verdana, sans-serif;
+}
+/*Tahoma (sans-serif)*/
+body {
+  font-family: Tahoma, sans-serif;
+}
+/*Trebuchet MS (sans-serif)*/
+body {
+  font-family: 'Trebuchet MS', sans-serif;
+}
+/*Times New Roman (serif)*/
+body {
+  font-family: 'Times New Roman', serif;
+}
+/*Georgia (serif)*/
+body {
+  font-family: Georgia, serif;
+}
+/*Garamond (serif)*/
+body {
+  font-family: Garamond, serif;
+}
+/*Courier New (monospace)*/
+body {
+  font-family: 'Courier New', monospace;
+}
+/*Brush Script MT (cursive)*/
+body {
+  font-family: 'Brush Script MT', cursive;
+}
+
+/*CSS Font Fallbacks*/
+/*Serif
+Sans-serif
+Monospace
+Cursive
+Fantasy*/
+
+/*Font Style*/
+p.normal {
+    font-style: normal;
+}
+p.italic {
+    font-style: italic;
+}
+p.oblique {
+    font-size: oblique;
+}
+
+/*CSS Font Weight*/
+p.normal {
+    font-weight: normal;
+}
+p.light {
+    font-weight: lighter;
+}
+p.thick {
+    font-weight: bold;
+}
+p.thicker {
+    font-weight: 900;
+}
+
+/*CSS Font Variant*/
+p.normal {
+    font-variant: normal;
+}
+p.small {
+    font-variant: small-caps;
+}
+
+/*CSS Font Size*/
+/*Set Font Size With Pixels*/
+h1 {
+    font-size: 50px;
+}
+h2 {
+    font-size: 40px;
+}
+h3 {
+    font-size: 30px;
+}
+/*Set Font Size With Em*/
+body {
+    font-size: 20px;
+}
+h1 {
+    font-size: 3.0em;
+}
+h2 {
+    font-size: 1.875em;
+}
+p {
+    font-size: 1em;
+}
+
+/*Set Font Size With Rem*/
+html {
+    font-size: 20px;
+}
+h1 {
+    font-size: 2.5rem;
+}
+h2 {
+    font-size: 1.875rem;
+}
+p {
+    font-size: 1rem;
+}
+
+/*The vw Unit*/
+h1 {
+    font-size: 10vw;
+}
+p {
+    font-size: 5vw;
+}
+
+/*CSS Google Fonts*/
+/*Google Fonts*/
+/*
+<head>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Sofia">
+<style>
+body {
+  font-family: "Sofia", sans-serif;
+}
+</style>
+</head>
+*/
+
+/*Use Multiple Google Fonts*/
+/*
+<head>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Audiowide|Sofia|Trirong">
+<style>
+h1.a {font-family: "Audiowide", sans-serif;}
+h1.b {font-family: "Sofia", sans-serif;}
+h1.c {font-family: "Trirong", serif;}
+</style>
+</head>
+*/
+
+/*Styling Google Fonts*/
+/*
+<head>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Sofia">
+<style>
+body {
+  font-family: "Sofia", sans-serif;
+  font-size: 30px;
+  text-shadow: 3px 3px 3px #ababab;
+}
+</style>
+</head>
+*/
+
+/*Enabling Font Effects*/
+/*
+<head>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Sofia&effect=fire">
+<style>
+body {
+  font-family: "Sofia", sans-serif;
+  font-size: 30px;
+}
+</style>
+</head>
+<body>
+
+<h1 class="font-effect-fire">Sofia on Fire</h1>
+
+</body>
+*/
+
+/*CSS Great Font Pairings*/
+/*Font Pairing Rules*/
+body {
+    background-color: black;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 20px;
+    color: grey;
+}
+h1 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 60px;
+    color: white;
+}
+
+/*CSS Font Property*/
+/*The CSS Font Shorthand Property*/
+p.a {
+    font: 20px Arial, sans-serif;
+}
+p.b {
+    font: italic bold 20px Arial, sans-serif;
+}
+p.c {
+    font: italic small-caps bold 20px/40px Georgia, serif;
+}

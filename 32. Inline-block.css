@@ -1,0 +1,40 @@
+/*CSS Property*/
+/*
+Property---------Description
+display        	Specifies the display behavior (the type of rendering box) of an element
+*/
+
+/*CSS display: inline-block*/
+/*display: inline-block*/
+span.a {
+    display: inline;
+    padding: 10px;
+    border: 5px solid red;
+}
+span.b {
+    display: inline-block;
+    width: 100px;
+    height: 35px;
+    padding: 10px;
+    border: 5px solid red;
+}
+span.c {
+    display: block;
+    width: 100px;
+    height: 35px;
+    padding: 10px;
+    border: 10px;
+}
+
+/*Create a Horizontal Navigation Menu*/
+.nav {
+    background-color: lightblue;
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+.nav li {
+    display: inline-block;
+    font-size: 20px;
+    padding: 20px;
+}

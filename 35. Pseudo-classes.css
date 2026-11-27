@@ -1,0 +1,109 @@
+/*Interactive Pseudo-classes*/
+/*Interactive pseudo-classes apply styles based on user interaction:
+:hover - When mouse is over an element
+:focus - When an element has focus
+:active - When an element is being activated
+:link - Unvisited links
+:visited - Visited links
+
+/*Structural Pseudo-classes*/
+/*
+Structural pseudo-classes select elements based on their position in the document tree:
+
+:first-child - First child of a parent
+:last-child - Last child of a parent
+:nth-child(n) - The nth child of a parent
+:lang() - Elements with a specific language
+:last-child - Matches the last child of a parent
+:nth-child(n) - Matches the nth child of a parent
+:nth-last-child(n) - Matches the nth child from the end
+:only-child - Matches an element that is the only child
+:first-of-type - Matches the first element of its type
+:last-of-type - Matches the last element of its type
+*/
+
+
+/*CSS Pseudo-classes*/
+/*
+selector:pseudo-class-name {
+    CSS properties
+}
+*/
+
+/*CSS Interactive Pseudo-classes*/
+/*Pseudo-classes Used on Links*/
+/* unisited link */
+a:link {
+  color: #FF0000;
+}
+/* visited link */
+a:visited {
+    color: #00FF00;
+}
+/* mouse over link */
+a:hover {
+    color: #FF00FF;
+}
+/* selected link */
+a:active {
+    color: #0000FF;
+}
+
+
+/*:hover on <div>*/
+div:hover {
+    background-color: red;
+}
+
+/*:focus on <input>* */
+input:focus {
+    background-color: red;
+}
+
+/*Pseudo-classes and HTML Classes*/
+a.highlight:hover {
+    color: #ff0000;
+}
+
+/*Simple Tooltip Hover*/
+p {
+    display: none;
+    background-color: red;
+    padding: 20px;
+}
+div:hover p{
+    display: black;
+}
+
+/*CSS Structural Pseudo-classes*/
+/*The CSS :first-child Pseudo-class*/
+p:first-child {
+    color: rebeccapurple;
+}
+
+/*Style the first <em> element in all <p> elements*/
+p em:first-child {
+    color: red;
+}
+
+/*Style all <em> elements in all first child <p> elements*/
+p:first-child em {
+    color: red;
+}
+
+/*The CSS :lang() Pseudo-class*/
+/*
+<html>
+<head>
+<style>
+q:lang(no) {
+  quotes: "~" "~";
+}
+</style>
+</head>
+<body>
+
+<p>Some text <q lang="no">A quote in a paragraph</q> Some text.</p>
+</body>
+</html>
+*/

@@ -1,0 +1,21 @@
+/*CSS Combinators*/
+/*Descendant Combinator (space)*/
+div p {
+    background-color: red;
+}
+
+/*Child Combinator (>)*/
+div > p {
+    background-color: red;
+}
+
+/*Next Sibling Combinator (+)*/
+div + p {
+    background-color: red;
+}
+
+/*Subsequent-sibling Combinator (~)*/
+div ~ p {
+    background-color: red;
+}
+

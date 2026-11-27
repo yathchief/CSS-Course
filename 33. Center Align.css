@@ -1,0 +1,74 @@
+/*CSS Center Align*/
+/*CSS Centering Elements*/
+.center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/*CSS Horizontal Align*/
+/*Center Align Block Elements*/
+.center {
+    margin: auto;
+    width: 50%;
+    border: 5px solid red;
+    padding: 10px;
+}
+
+/*Center Align Text*/
+p {
+    text-align: center;
+}
+
+/*Center Align an Image*/
+img {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 40%;
+}
+
+/*Left and Right Align - Using position*/
+.right {
+    position: absolute;
+    right: 0px;
+    width: 300px;
+    border: 5px solid red;
+    padding: 10px;
+}
+
+/*Left and Right Align - Using float*/
+.right {
+    float: right;
+    width: 300px;
+    border: 5px solid red;
+    padding: 10px;
+    
+}
+
+/*CSS Vertical Align*/
+/*Center Align with Flexbox*/
+.center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 200px;
+    border: 5px solid red;
+}
+
+/*Center Align with Grid*/
+.center {
+    display: grid;
+    place-items: center;
+    height: 200px;
+    border: 5px solid green;
+}
+
+/*Center Align with position and transform*/
+.contianer p {
+    margin: 0;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}

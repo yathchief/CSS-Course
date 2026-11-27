@@ -1,0 +1,110 @@
+/*CSS Table Properties*/
+/*
+Property----------------Description
+border	                Sets all the border properties in one declaration
+border-collapse     	Specifies whether or not table borders should be collapsed
+border-spacing	        Specifies the distance between the borders of adjacent cells
+caption-side	        Specifies the placement of a table caption
+empty-cells	            Specifies whether or not to display borders and background on empty cells in a table
+table-layout	        Sets the layout algorithm to be used for a table
+*/
+
+/*CSS Tables*/
+/*Table Borders*/
+table, th, td {
+    border: 1px solid;
+}
+
+/*Table Border Color*/
+table, th, td {
+    border: 1px solid green;
+}
+
+/*Collapse Table Borders*/
+table {
+    border-collapse: collapse;
+}
+
+/*Table Padding*/
+th, td {
+    padding: 10PX;
+}
+
+/*Border Spacing*/
+table {
+    border-collapse: separate;
+    border-spacing: 20px;
+}
+
+/*Outside Table Borders*/
+table {
+    border: 1px solid;
+}
+
+/*Table Size*/
+/*Table Width in Percent*/
+table {
+    width: 100%;
+}
+
+/*Table Width in a Fixed Width*/
+table {
+    width: 500px
+}
+
+/*Table Width Using auto*/
+table {
+    width:auto;
+}
+
+/*Table Height*/
+th {
+    height: 50px;
+}
+
+/*Table Alignment*/
+/*Horizontal Alignment*/
+td {
+    text-align: center;
+}
+
+/*text-align: left*/
+th {
+    text-align: left;
+}
+
+/*Vertical Alignment*/
+td {
+    height: 50px;
+    vertical-align: bottom;
+}
+
+/*CSS Table Styling*/
+/*Table Padding*/
+th, td {
+    padding: 10px;
+    text-align: left;
+}
+
+/*Horizontal Dividers*/
+th, td {
+    border-bottom: 1px solid #ddd;
+}
+
+/*Hoverable Table*/
+tr:hover {background-color: red;}
+
+/*Zebra-striped Table*/
+tr:nth-child(even) {background-color: #ffffff;}
+
+/*Table Color*/
+th {
+    background-color: #ffffff;
+    color: white;
+}
+
+/*CSS Responsive Tables*/
+/*Responsive Tables*/
+div.tablecontianer {
+    overflow-x: auto;
+}

@@ -1,0 +1,70 @@
+/*All CSS Positioning Properties*/
+/*
+
+/*Sticky vs. Fixed*/
+/*
+Feature--------------position: sticky-----------------------position: fixed
+Initial behavior	 Acts like relative	                    Always fixed to viewport
+Space in document	Takes up space initially	            Does not take up space
+Scroll behavior	    Sticks after threshold	                Always fixed
+Container bound 	Yes, respects parent boundaries     	No, always relative to viewport
+/*
+
+Property---------Description
+bottom	        Sets the bottom margin edge for a positioned box
+clip	        Clips an absolutely positioned element
+left	        Sets the left margin edge for a positioned box
+position	    Specifies the type of positioning for an element
+right	        Sets the right margin edge for a positioned box
+top	            Sets the top margin edge for a positioned box
+*/
+
+
+*CSS The position Property*/
+/*position: static*/
+div.static {
+    position: static;
+    border: 3px solid #ffffff;
+}
+
+/*position: relative*/
+div.relative {
+    position: relative;
+    left: 30px;
+    border: 3px solid #ffffff;
+}
+
+/*CSS Fixed and Absolute Positioning*/
+/*position: fixed*/
+div.fixed {
+    position: fixed;
+    bottom: 0;
+    right: 0;
+    width: 300px;
+    border: 5px solid #ffffff;
+}
+
+/*position: absolute*/
+div.relative {
+    position: relative;
+    width: 400px;
+    height: 200px;
+    border: 3px solid green;
+}
+div.absolute {
+    position: absolute;
+    top: 80;
+    right: 0;
+    width: 200px;
+    height: 100px;
+    border: 5px solid red;
+}
+
+/*Sticky Positioning*/
+/*position: sticky*/
+div.sticky {
+    position: sticky;
+    top: 0;
+    background-color: red;
+    border: 5px solid #ffffff;
+}
