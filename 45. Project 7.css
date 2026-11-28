@@ -1,0 +1,443 @@
+/*Project 7*/
+/*Html*/
+/*
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wander, a Travel Journal</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;600;800&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="dropdown">
+  <button class="dropbtn">Trips</button>
+  <div class="dropdown-content">
+    <a href="#itinerary">Italy in 7 days</a>
+    <a href="#">Norway by train</a>
+    <a href="#">A weekend in Paris</a>
+  </div>
+</div>
+  <nav class="navbar">
+    <a class="logo" href="#"><i class="material-icons">flight_takeoff</i> Wander</a>
+    <a class="active" href="#places">Places</a>
+    <a href="#itinerary">Trips</a>
+    <a href="#packing">Packing</a>
+    <a href="#subscribe">Subscribe</a>
+  </nav>
+
+  <header id="hero">
+    <p class="kicker">A travel journal</p>
+    <h1>See the world, one city at a time</h1>
+    <p>Stories, tips and photos from Kai's trips around the world.</p>
+    <a class="button" href="#places">Start exploring</a>
+  </header>
+
+  <main>
+    <section class="section" id="story">
+      <h2>Why I travel</h2>
+      <p class="intro">Three years ago I sold my car, bought a backpack, and took a train to the sea. I have not stopped since.</p>
+      <p>Here I share the places I love, what I pack, and how to plan a trip without stress.</p>
+    </section>
+
+    <section class="section" id="places">
+      <h2>Favorite places</h2>
+      <div class="cards">
+        <div class="card">
+          <img src="https://www.w3schools.com/w3images/cinqueterre.jpg" alt="Cinque Terre">
+          <span class="badge">Top pick</span>
+          <p class="country">Italy</p>
+          <h3>Cinque Terre</h3>
+          <p>Five colorful villages on the cliffs by the sea.</p>
+        </div>
+        <div class="card">
+          <img src="https://www.w3schools.com/w3images/paris.jpg" alt="Paris">
+          <p class="country">France</p>
+          <h3>Paris</h3>
+          <p>Croissants for breakfast, and the Eiffel Tower at night.</p>
+        </div>
+        <div class="card">
+          <img src="https://www.w3schools.com/w3images/london2.jpg" alt="London">
+          <p class="country">England</p>
+          <h3>London</h3>
+          <p>Red buses, old bridges, and a museum on every corner.</p>
+        </div>
+        <div class="card">
+          <img src="https://www.w3schools.com/w3images/mountains2.jpg" alt="The Alps">
+          <span class="badge">New</span>
+          <p class="country">Austria</p>
+          <h3>The Alps</h3>
+          <p>Clean air, green valleys, and snow in July.</p>
+        </div>
+        <div class="card">
+          <img src="https://www.w3schools.com/w3images/pisa.jpg" alt="Pisa">
+          <p class="country">Italy</p>
+          <h3>Pisa</h3>
+          <p>Yes, it really leans. Yes, I took the photo.</p>
+        </div>
+        <div class="card">
+          <img src="https://www.w3schools.com/w3images/sanfran.jpg" alt="San Francisco">
+          <p class="country">USA</p>
+          <h3>San Francisco</h3>
+          <p>Steep streets, cable cars, and fog at sunset.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="itinerary">
+      <h2>Italy in 7 days</h2>
+      <table>
+        <tr><th>Day</th><th>Place</th><th>Do not miss</th></tr>
+        <tr><td>1 and 2</td><td>Rome</td><td>The Colosseum at sunrise</td></tr>
+        <tr><td>3</td><td>Florence</td><td>Gelato on the old bridge</td></tr>
+        <tr><td>4</td><td>Pisa</td><td>The leaning tower photo</td></tr>
+        <tr><td>5 and 6</td><td>Cinque Terre</td><td>The hike between the villages</td></tr>
+        <tr><td>7</td><td>Milan</td><td>The cathedral roof</td></tr>
+      </table>
+    </section>
+
+    <section class="section" id="packing">
+      <h2>My packing list</h2>
+      <ul class="checklist">
+        <li><i class="material-icons">badge</i> Passport</li>
+        <li><i class="material-icons">photo_camera</i> Camera</li>
+        <li><i class="material-icons">power</i> Adapter</li>
+        <li><i class="material-icons">hiking</i> Good shoes</li>
+        <li><i class="material-icons">book</i> Notebook</li>
+        <li><i class="material-icons">umbrella</i> Rain jacket</li>
+      </ul>
+    </section>
+
+    <section class="section" id="quote">
+      <blockquote>The world is a book, and those who do not travel read only one page.</blockquote>
+      <p class="author">Saint Augustine</p>
+    </section>
+
+    <section class="section" id="subscribe">
+      <h2>Get new stories</h2>
+      <p>One email a month. No spam, only travel.</p>
+      <form action="/action_page.php">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" placeholder="Your name">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="you@example.com">
+        <input type="submit" value="Subscribe">
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>Made by Kai while learning CSS at W3Schools.</p>
+  </footer>
+
+</body>
+</html>
+*/
+
+
+/*CSS*/
+/*
+body {
+  background-color: #EEF0F3;
+  color: #334155;
+  margin: 0;
+  font-family: 'Geist', sans-serif;
+  line-height: 1.6;
+}
+input[type=text], input[type=email] {
+  width: 100%;
+  padding: 14px 16px;
+  margin-top: 6px;
+  border: 2px solid white;
+  border-radius: 14px;
+  background-color: white;
+  font-size: 16px;
+  box-sizing: border-box;
+}
+input[type=submit] {
+  background-color: #0F172A;
+  color: white;
+  border: none;
+  padding: 14px 34px;
+  border-radius: 30px;
+  font-size: 16px;
+  font-weight: bold;
+  margin-top: 16px;
+  cursor: pointer;
+}
+input:focus {
+  border-color: #2563EB;
+  outline: none;
+}
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+.dropbtn {
+  background: none;
+  border: none;
+  font: inherit;
+  font-weight: 600;
+  color: #0F172A;
+  padding: 8px 16px;
+  cursor: pointer;
+}
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: white;
+  min-width: 220px;
+  border-radius: 16px;
+  padding: 8px;
+  z-index: 20;
+}
+.dropdown-content a {
+  display: block;
+}
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+.navbar a.active {
+  background-color: #0F172A;
+  color: white;
+}
+#hero {
+  background-image: url("https://www.w3schools.com/w3images/cinqueterre.jpg");
+  background-size: cover;
+  background-position: center;
+  color: white;
+  padding: 56px 48px 120px;
+  margin: 16px;
+  border-radius: 28px;
+}
+
+h2, h3 {
+  color: #0F172A;
+  letter-spacing: -1px;
+}
+
+a {
+  color: #2563EB;
+}
+
+.navbar {
+  background-color: white;
+  width: fit-content;
+  margin: 16px auto;
+  padding: 6px;
+  border-radius: 30px;
+  position: sticky;
+  top: 12px;
+  z-index: 10;
+}
+
+.section {
+  background-color: white;
+  padding: 40px;
+  margin: 16px;
+  border-radius: 28px;
+}
+
+#quote {
+  background-color: #0F172A;
+  color: white;
+  position: relative;
+  overflow: hidden;
+}
+
+#subscribe {
+  background-color: #E0EAFF;
+}
+
+.card {
+  background-color: #F8FAFC;
+  padding: 12px;
+  display: inline-block;
+  vertical-align: top;
+  width: 250px;
+  margin: 0 12px 16px 0;
+  border: 1px solid #E2E8F0;
+  border-radius: 20px;
+  position: relative;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 14px;
+}
+
+blockquote {
+  border-left: 4px solid #2563EB;
+  padding-left: 24px;
+  margin: 0;
+  font-size: 30px;
+  font-weight: 600;
+  line-height: 1.3;
+  letter-spacing: -0.5px;
+}
+
+#hero h1 {
+  font-size: 72px;
+  line-height: 1;
+  letter-spacing: -3px;
+  max-width: 700px;
+  margin: 8px 0 16px;
+  text-shadow: 0 2px 20px rgba(0, 0, 0, 0.35);
+}
+
+.kicker, .country {
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-size: 12px;
+  font-weight: bold;
+  margin: 0;
+}
+
+.country {
+  color: #2563EB;
+  margin-top: 12px;
+}
+
+.author {
+  color: #94A3B8;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-size: 13px;
+  padding-left: 28px;
+}
+
+.material-icons {
+  vertical-align: middle;
+  color: #2563EB;
+  font-size: 20px;
+}
+
+.navbar a {
+  color: #0F172A;
+  text-decoration: none;
+  display: inline-block;
+  padding: 8px 16px;
+  border-radius: 30px;
+  font-weight: 600;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.button {
+  display: inline-block;
+  background-color: #2563EB;
+  color: white;
+  padding: 14px 30px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.button:hover {
+  background-color: #1D4ED8;
+  text-decoration: none;
+}
+
+.checklist {
+  list-style: none;
+  padding: 0;
+}
+
+.checklist li {
+  display: inline-block;
+  background-color: #F1F5F9;
+  color: #0F172A;
+  padding: 10px 18px;
+  border-radius: 30px;
+  margin: 0 8px 10px 0;
+  font-weight: 600;
+}
+
+footer {
+  text-align: center;
+  color: #64748B;
+  padding: 24px;
+}
+
+main {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+th {
+  text-align: left;
+  color: #64748B;
+  font-weight: 600;
+  padding: 12px 16px;
+  border-bottom: 2px solid #E2E8F0;
+}
+
+td {
+  padding: 12px 16px;
+  border-bottom: 1px solid #F1F5F9;
+}
+
+tr:nth-child(even) {
+  background-color: #F8FAFC;
+}
+
+form {
+  max-width: 480px;
+}
+
+label {
+  display: block;
+  font-weight: 600;
+  color: #0F172A;
+  margin-top: 12px;
+}
+
+.badge {
+  position: absolute;
+  top: 22px;
+  left: 22px;
+  background-color: #2563EB;
+  color: white;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.intro {
+  overflow: auto;
+}
+
+.intro::first-letter {
+  float: left;
+  font-size: 64px;
+  line-height: 0.9;
+  font-weight: 800;
+  color: #2563EB;
+  margin: 4px 10px 0 0;
+}
+
+#quote::before {
+  content: "\201C";
+  position: absolute;
+  top: -30px;
+  right: 32px;
+  font-size: 220px;
+  font-weight: 800;
+  color: #2563EB;
+  opacity: 0.5;
+}
+
+#quote blockquote {
+  position: relative;
+}
+*/

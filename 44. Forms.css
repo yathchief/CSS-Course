@@ -1,0 +1,254 @@
+/*CSS Forms*/
+/*Styling Forms*/
+/*
+<!DOCTYPE html>
+<html>
+<style>
+form {
+  border-radius: 5px;
+  background-color: #f2f2f2;
+  padding: 20px;
+}
+
+label {display: block;}
+
+input[type=text], select {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  display: inline-block;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+input[type=submit] {
+  width: 100%;
+  background-color: #4CAF50;
+  color: white;
+  padding: 14px;
+  margin: 8px 0;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+input[type=submit]:hover {
+  background-color: #45a049;
+}
+</style>
+<body>
+
+<h2>Style an HTML Form with CSS</h2>
+
+<form action="/action_page.php">
+  <label for="fname">First Name</label>
+  <input type="text" id="fname" name="firstname" placeholder="Your name..">
+
+  <label for="lname">Last Name</label>
+  <input type="text" id="lname" name="lastname" placeholder="Your last name..">
+
+  <label for="country">Country</label>
+  <select id="country" name="country">
+    <option value="australia">Australia</option>
+    <option value="canada">Canada</option>
+    <option value="usa">USA</option>
+  </select>
+  
+  <input type="submit" value="Submit">
+</form>
+
+</body>
+</html>
+*/
+
+/*CSS Form Inputs*/
+/*Style Input Width*/
+input {
+  width: 100%;
+}
+
+/*Style Input Padding*/
+input[type=text] {
+  width: 100%;
+  padding: 20px;
+  margin: 10px 0;
+  box-sizing: border-box;
+}
+
+/*Style Input Border*/
+input[type=text] {
+  border: 10px solid red;
+  border-radius: 10px;
+}
+
+/*Style Input Borde(bottom border)*/
+input[type=text] {
+  border: none;
+  border-bottom: 10px solid red;
+}
+
+/*Style Input Background Color and Color*/
+input[type=text] {
+  background-color: #3CBC8D;
+  color: white;
+}
+
+/*CSS Form Focus and Icons*/
+/*Style Input with Focus*/
+input[type=text]:focus {
+  background-color: lightblue;
+}
+
+/*Style Input with icon/image*/
+input[type=tex] {
+  background-color: white;
+  background-image: url('searchicon.png');
+  background-position: 10px 10px;
+  background-repeat: no-repeat;
+  padding-left: 40px;
+}
+
+/*Animated Search Input*/
+input[type=text] {
+  transition: width 0.5s ease-in-out;
+}
+input[type=text] {
+  width: 100%;
+}
+
+/*CSS Form Elements*/
+/*Style Textarea*/
+textarea {
+  width: 100%;
+  height: 200px;
+  padding: 20px 30px;
+  box-sizing: border-box;
+  border: 10px solid #ccc;
+  border-radius: 10px;
+  background-color: #f8f8f8;
+  resize: none;
+}
+
+/*Style a Dropdown Menu*/
+select {
+  width: 100%;
+  padding: 20px 30px;
+  border: none;
+  border-radius: 10px;
+  background-color: #f8f8f8;
+}
+
+/*Style Form Buttons*/
+input[type=button], input[type=submit], input[type=reset] {
+  background-color: #04AA6D;
+  border: none;
+  color: red;
+  padding: 16px;
+  text-decoration: none;
+  margin: 10px 20px;
+  cursor: pointer;
+}
+
+/*CSS Responsive Form*/
+/*
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+* {
+  box-sizing: border-box;
+}
+
+.responsive-form {
+  max-width: 600px;
+  width: 100%;
+  border-radius: 4px;
+  border: 2px solid #04AA6D;;
+  background-color:  #f2f2f2;
+  padding: 20px;
+}
+
+form {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+label {
+  min-width: 48%;
+  margin-bottom: 10px;
+}
+
+input[type=text], select {
+  min-width: 45%;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  padding: 10px;
+}
+
+textarea {
+  min-width: 45%;
+  height: 150px;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  padding: 10px;
+}
+
+input[type=submit] {
+  width: 100%;
+  background-color: #04AA6D;
+  color: white;
+  padding: 14px;
+  margin: 8px 0;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+@media screen and (max-width: 600px) {
+  label,
+  input[type=text],
+  input[type=submit],
+  select, textarea {
+    flex: 100%;
+    min-width: 100%;
+  }
+}
+</style>
+</head>
+
+<body>
+<h2>Responsive Form</h2>
+<p>Resize the screen to see the form layout change!</p>
+
+<div class="responsive-form">
+
+ <form action="/action_page.php">
+   <label for="fname">First Name:</label>
+   <input type="text" id="fname" name="fname" placeholder="Your first name">
+
+   <label for="lname">Last Name:</label>
+   <input type="text" id="lname" name="lname" placeholder="Your last name">
+
+   <label for="country">Country:</label>
+   <select id="country" name="country">
+     <option value="australia">Australia</option>
+     <option value="canada">Canada</option>
+     <option value="usa">USA</option>
+    </select>
+    
+    <label for="message">Message:</label>
+    <textarea id="message" name="message" placeholder="Write something.."></textarea>
+
+    <input type="submit" value="Submit">
+ </form>
+
+</div>
+
+</body>
+</html>
+*/

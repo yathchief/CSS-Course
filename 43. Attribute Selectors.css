@@ -1,0 +1,62 @@
+/*All CSS Attribute Selectors*/
+/*
+
+Selector---------------Description
+[attribute]	                          Select elements with a specific attribute
+[attribute=value]	              Select elements with a specific attribute with an exact value
+[attribute~=value]	          Select elements with an attribute value containing a specific word
+[attribute|=value]	          Select elements with the value or value followed by hyphen
+[attribute^=value]	        Select elements whose value starts with a specific value
+[attribute$=value]	        Select elements whose value ends with a specific value
+[attribute*=value]	        Select elements whose value contains a specific value
+*/
+
+/*CSS Attribute Selectors*/
+/*[attribute] Selector*/
+a[target] {
+    background-color: red;
+}
+
+/*CSS [attribute="value"] Selector*/
+a[target="_blank"] {
+  background-color: red;
+}
+
+/*CSS [attribute~="value"] Selector*/
+[title~="flower"] {
+  border: 5px solid red;
+}
+
+/*CSS [attribute|="value"] Selector*/
+[class|="top"] {
+  background: red;
+}
+
+/*CSS Advanced Attribute Selectors*/
+/*[attribute^="value"] Selector*/
+[class^="top"] {
+  background: red;
+}
+
+/*CSS [attribute$="value"] Selector*/
+[class$="test"] {
+  background: red;
+}
+
+/*[attribute*="value"] Selector*/
+[class*="te"] {
+  background: red;
+}
+
+/*Style Form Elements With Attribute Selectors*/
+input[type="text"] {
+  width: 200px;
+  padding: 10px;
+  margin-bottom: 10px;
+  background-color: lightgoldenrodyellow;
+}
+input[type="button"] {
+  width: 100px;
+  padding: 10px;
+  background-color: red;
+}
