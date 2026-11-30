@@ -1,2 +1,60 @@
+/*CSS Counter Properties*/
+/*
+Property--------------Description
+content	                            Used with the ::before and ::after pseudo-elements, to insert generated content
+counter-increment	        Increments one or more counter values
+counter-reset	                Creates or resets one or more counters
+counter()	                        Returns the current value of the named counter
+counters()	                        Returns the current values of the named and nested counters
+*/
+
 /*CSS Counters*/
 /*Increase and Decrease Counter*/
+body {
+    counter-reset: section;
+}
+h2:before {
+    counter-increment: section;
+    content: "Section " counter(section) ": ";
+}
+
+/*Decrementing a Counter*/
+body {
+    counter-reset: section;
+}
+h2:before {
+    counter-increment: section -1;
+    content: "Section " counter(section) ": ";
+}
+
+/*Incrementing by Custom Values*/
+body {
+    counter-reset: section;
+}
+h2:before {
+    counter-increment: section 2;
+    content: "Section " counter(section) ": ";
+}
+
+/*CSS Nested Counters*/
+/*Using Two Counters*/
+body {
+    counter-reset: section;
+}
+h1 {
+    counter-reset: subsection;
+}
+h1:before {
+    counter-increment: subsection;
+    content: counter(section) "." counter(subsection) " ";
+}
+
+/*counters() Function*/
+ol {
+    counter-reset: section;
+    list-style-type: none;
+}
+li:before {
+    counter-increment: section;
+    content: counter(section,".") " ";
+}
