@@ -15,3 +15,29 @@ clamp()
     border: 1px solid black;
     padding: 10px;
 }
+/*max() Function*/
+#div1 {
+    height: 100px;
+    width: max(50%, 300px);
+    border: 1px solid black;
+    padding: 10px;
+}
+
+/*min() Function*/
+#div1 {
+    height: 100px;
+    width: min(50%, 300px);
+    border: 1px solid black;
+    padding: 10px;
+}
+
+/*clamp() Function*/
+h2 {
+    font-size:  clamp(1.5rem, 5vw, 5rem);
+}
+div {
+    border: 1px solid green;
+    padding: 10px;
+    font-size: clamp(1rem, 2.5vw, 2rem);
+    width: clamp(200px, 50%, 600px);
+}

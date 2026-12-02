@@ -1,0 +1,44 @@
+/*CSS Performance Optimization*/
+/*Optimizing CSS*/
+/*Bad*/
+body #navlist ul li a.button:hover {
+    background-color: red;
+}
+
+/*Good*/
+.button:hover {
+    background-color: red;
+}
+
+/*Avoid Universal Selector for Styling*/
+* {
+    margin: 0;
+    padding: 0;
+    font-size: 20px;
+}
+
+/*Avoid Inline Styles*/
+/*Bad*/
+/*
+<div style="color: red; font-size: 20px;">Hello</div>
+<p style="color: green; font-size: 20px;">World</p>
+*/
+
+/*Avoid @import*/
+/*
+<link rel="stylesheet" href="style.css">
+*/
+
+/*Use Shorthand Properties*/
+/*Long version*/
+/*
+margin-top: 10px;
+margin-right: 20px;
+margin-bottom: 10px;
+margin-left: 20px;
+*/
+/*Short version*/
+/*
+margin: 10px 20px;
+*/
+

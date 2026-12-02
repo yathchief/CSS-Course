@@ -1,0 +1,49 @@
+/*CSS Website Layout*/
+/*Header*/
+header {
+    background-color: #f1f1f1f1;
+    text-align: center;
+    padding: 10px;
+}
+
+/*Navigation Bar*/
+ul.topnav {
+    display: flex;
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    background-color: #333333;
+}
+ul.topnav li a {
+    display: block;
+    color: #f1f1f1f1;
+    padding: 20px 30px;
+    text-decoration: none;
+}
+ul.topnav li a:hover {
+    background-color: #dddddd;
+    color: black;
+}
+
+/*Layout Content*/
+div.flex-cotainer {
+    display: flex;
+    flex-direction: row;
+}
+div.flex-cotainer > div {
+    margin: 10px;
+}
+@media screen and (max-width:600px) {
+    div.flex-cotianer {
+        flex-direction: column;
+    }
+}
+
+/*Basic and Fixed Footer*/
+footer {
+    background-color: #f1f1f1f1;
+    text-align: center;
+    padding: 10px;
+}
+
+/*Responsive Website*/
