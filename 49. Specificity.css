@@ -1,0 +1,90 @@
+/*CSS Specificity*/
+/*Specificit*/
+/*
+<html>
+<head>
+  <style>
+    p {color: red;}
+  </style>
+</head>
+<body>
+
+<p>Hello World!</p>
+
+</body>
+</html>
+/*
+/*(named "test")*/
+/*
+<html>
+<head>
+  <style>
+    .test {color: green;}
+    p {color: red;}
+  </style>
+</head>
+<body>
+
+<p class="test">Hello World!</p>
+
+</body>
+</html>
+*/
+/*(named "demo")*/
+/*
+<html>
+<head>
+  <style>
+    #demo {color: blue;}
+    .test {color: green;}
+    p {color: red;}
+  </style>
+</head>
+<body>
+
+<p id="demo" class="test">Hello World!</p>
+
+</body>
+</html>
+*/
+
+/*CSS Specificity Hierarchy*/
+/*Calculate the Specificity Weight*/
+/*
+<html>
+<head>
+  <style>
+    #demo {color: blue;}
+    p#demo {color: orange;}
+    .test {color: green;}
+    p.test {color: green;}
+    p {color: red;}
+  </style>
+</head>
+<body>
+
+<p id="demo" class="test">Hello World!</p>
+
+</body>
+</html>
+*/
+/*More Specificity Examples*/
+h1 {background-color: red;}
+h1 {background-color: green;}
+/*ID selectors beat attribute selectors*/
+#myDiv {background-color: red;}
+div[id=myDiv] {background-color: green;}
+/*A class selector beats element selectors*/
+.intro {background-color: red}
+h1 {background-color: green;}
+/*The universal selector (*)*/
+* {background-color: red;}
+h1 {background-color: green;}
+/*Inline style vs external style sheet*/
+/*From external CSS file:*/
+/*
+#content h1 {background-color: red;}
+<style>
+#content h1 {background-color: yellow;}
+</style>
+*/
