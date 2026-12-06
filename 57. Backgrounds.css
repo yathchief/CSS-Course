@@ -1,0 +1,135 @@
+/*CSS Advanced Background Properties*/
+/*
+Property------------------Description
+background	            A shorthand property for setting all the background properties in one declaration
+background-clip	        Specifies the painting area of the background
+background-image	    Specifies one or more background images for an element
+background-origin	    Specifies where the background image(s) is/are positioned
+background-size	        Specifies the size of the background image(s)
+*/
+
+/*CSS Multiple Backgrounds*/
+/*Multiple Backgrounds*/
+#example1 {
+    background-image: url(image.gif), url(image2.gif);
+    background-position: right bottom, left top;
+    background-repeat: no-repeat, repeat;
+}
+/*Multiple Backgrounds (shorthand property)*/
+#example1 {
+    background: url(image.gif) right bottom no-repeat, url(image2.gif) left top repeat;
+}
+
+/*CSS Background Size*/
+/*background-size Property*/
+#div1 {
+    background-image: url(image.jpg);
+    background-position: right top;
+    background-repeat: no-repeat;
+    background-size: 100px 80px;
+}
+
+/*background-size - auto, contain and cover*/
+#div1 {
+    border: 1px solid black;
+    background-image: url(image.gif);
+    background-repeat: no-repeat;
+    background-size: contain;
+}
+#div2 {
+    border: 1px solid black;
+    background-image: url(imgae.gif);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+#div3 {
+    border: 1px solid black;
+    background-image: url(image.gif);
+    background-repeat: no-repeat;
+    background-size: auto;
+}
+
+/*Define Sizes of Multiple Background Images*/
+#div1 { 
+    background-image: url(image.gif), url(image2.gif), url(image3.gif);
+    background-position: left top, right bottom, left top;
+    background-repeat: no-repeat, no-repeat, repeat;
+    background-size: contain, 200px, auto;
+}
+
+/*Full Size Background Image*/
+html {
+    background: url(image.jpg) no-repeat center fixed;
+    background-size: cover;
+}
+
+/*Hero Image*/
+.hero-image {
+    background: url(image.jpg) no-repeat center;
+    background-size: cover;
+    height: 500px;
+    position: relative;
+}
+
+/*CSS Background Origin*/
+/*background-origin Property*/
+#div1 {
+    border: 1px solid beige;
+    padding: 40px;
+    background-image: url(image.gif);
+    background-repeat: no-repeat;
+    background-origin: padding-box;
+}
+#div2 {
+    border: 2px solid black;
+    padding: 40px;
+    background-image: url(image2.gif);
+    background-repeat: no-repeat;
+    background-origin: border-box;
+}
+#div3 {
+    border: 3px solid blueviolet;
+    background-image: url(image3.gif);
+    background-repeat: no-repeat;
+    background-origin: content-box;
+}
+
+/*CSS Background Clip*.
+/*background-clip Property*/
+#div1 {
+    border: 10px dotted violet;
+    padding: 40px;
+    background-image: url(image.gif);
+    background-clip: border-box;
+}
+#div2 {
+    border: 10px dotted lavender;
+    padding: 40px;
+    background-image: url(image2.gif);
+    background-clip: padding-box;
+}
+#div3 {
+    border: 10px dotted aliceblue;
+    padding: 40px;
+    background-image: url(image3.gif);
+    background-clip: content-box;
+}
+/*background-clip Property( with a background color)*/
+#div1 {
+  border: 10px dotted black;
+  padding: 40px;
+  background-color: lightblue;
+  background-clip: border-box;
+}
+#div2 {
+  border: 10px dotted black;
+  padding: 40px;
+  background-color: lightblue;
+  background-clip: padding-box;
+}
+#div3 {
+  border: 10px dotted black;
+  padding: 40px;
+  background-color: lightblue;
+  background-clip: content-box;
+}

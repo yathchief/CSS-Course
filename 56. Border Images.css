@@ -1,0 +1,43 @@
+/*CSS Border Image Properties*/
+/*
+
+Property-------------------Description
+border-image	            A shorthand property for setting all the border-image-* properties
+border-image-source	        Specifies the path to the image to be used as a border
+border-image-slice	        Specifies how to slice the border image
+border-image-width	        Specifies the widths of the border image
+border-image-outset	        Specifies the amount by which the border image area extends beyond the border box
+border-image-repeat	        Specifies whether the border image should be repeated, rounded or stretched
+*/
+
+/*CSS Border Images*/
+/*border-image Property*/
+#borderimg {
+    border: 10px solid transparent;
+    padding: 20px;
+    border-image: url(image.png);
+}
+
+/*border-image Property (stretch)*/
+#borderimg {
+    border: 10px solid transparent;
+    padding: 20px;
+    border-image: url(image.png) 30 stretch;
+}
+
+/*CSS border-image - Different Slice Values*/
+#borderimg1 {
+    border: 10px solid transparent;
+    padding: 15px;
+    border-image: url(image.png) 50 round;
+}
+#borderimg2 {
+    border: 10px solid transparent;
+    padding: 20px;
+    border-image: url(image.png) 20% round;
+}
+#borderimg3 {
+    border: 10px solid transparent;
+    padding: 20px;
+    border-image: url(image.png) 30% round;
+}
