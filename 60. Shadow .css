@@ -1,0 +1,82 @@
+/*CSS Shadow Properties*/
+/*
+Property-------------Description
+box-shadow	        Adds one or more shadows to an element
+text-shadow	        Adds one or more shadows to a text
+*/
+
+/*CSS Shadow Effects*/
+/*Text Shadow*/
+h1 {
+    color: red;
+    text-shadow: 2px 2px 5px #000000;
+}
+/*Text Shadow(Horizontal and vertical shadow)*/
+h1 {
+    text-shadow: 2px 2px;
+}
+/*Text Shadow (add a color)*/
+h1 {
+    text-shadow: 2px 2px red;
+}
+/*Text Shadow (add a color + add a blur)*/
+h1 {
+    text-shadow: 2px 2px 5px red;
+}
+/*Text Shadow (neon glow shadow)*/
+h1 {
+    text-shadow: 0 0 3px #ff0000;
+}
+
+/*Multiple Shadows*/
+h1 {
+    text-shadow: 0 0 3px #ff0000, 0 0 5px #0000ff;
+}
+/*Multiple Shadows (a white text with black, blue, and darkblue shadow)*/
+h1 {
+    color: white;
+    text-shadow: 1px 1px 2px black, 0 0 25px blue, 0 0 5px darkblue;
+}
+/*Multiple Shadows(text-shadow property to create a plain border around some text (without shadows))*/
+h1 {
+    color: red;
+    text-shadow: -1px 0 black, 0 1px black, 1px 0 black, 0 -1px black;
+}
+
+/*CSS Box Shadow*/
+/*Horizontal and Vertical Shadow*/
+div {
+    box-shadow: 10px 10px;
+}
+
+/*Specify a Color for the Shadow*/
+div {
+    box-shadow: 10px 10px lightsalmon;
+}
+
+/*Add a Blur Effect to the Shadow*/
+div {
+    box-shadow: 10px 10px 5px lightsalmon;
+}
+
+/*Set the Spread Radius of the Shadow*/
+div {
+    box-shadow: 10px 10px 5px 12px lightsalmon;
+}
+
+/*Set the inset Parameter*/
+div {
+    box-shadow: 10px 10px 5px lightgreen inset;
+}
+
+/*Add Multiple Shadows*/
+div { 
+    box-shadow: 5px 5px 8px red, 10px 10px 10px 8px green, 15px 15px 8px blue;
+}
+
+/*Creating Shadow Cards*/
+div.card {
+    width: 300px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    text-align: center;
+}

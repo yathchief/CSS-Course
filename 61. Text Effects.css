@@ -1,0 +1,49 @@
+/*CSS Text Effect Properties*/
+/*
+Property--------------Description
+text-justify	     Specifies how justified text should be aligned and spaced
+text-overflow	     Specifies how overflowed content that is not displayed should be signaled to the user
+word-break      	Specifies line breaking rules for non-CJK scripts
+word-wrap	        Allows long words to be able to be broken and wrap onto the next line
+writing-mode	    Specifies whether lines of text are laid out horizontally or vertically
+*/
+
+/*CSS Text Effects*/
+/*text-overflow Property*/
+p.test1 {
+    width: 200px;
+    border: 1px solid #000000;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: clip;
+}
+p.test2 {
+    width: 200px;
+    border: 1px solid #000000;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+
+/*word-wrap Property*/
+p {
+    word-wrap: break-word;
+}
+
+/*word-break Property*/
+p.test1 {
+    word-break: normal;
+}
+p.test2 {
+    word-break: break-all;
+}
+
+/*writing-mode Property*/
+p.test1 {
+    writing-mode: horizontal-tb;
+}
+span {
+    writing-mode: vertical-rl;
+}
+p.test2 {
+    writing-mode: vertical-rl;
+}
