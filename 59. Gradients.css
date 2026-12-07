@@ -1,0 +1,133 @@
+/*CSS Gradient Functions*/
+/*
+
+Function----------------------Description
+conic-gradient()	                        Creates a conic gradient. Define at least two colors (around a center point)
+linear-gradient()	                         Creates a linear gradient. Define at least two colors (top to bottom)
+radial-gradient()	                        Creates a radial gradient. Define at least two colors (center to edges)
+repeating-conic-gradient()	        Repeats a conic gradient
+repeating-linear-gradient()	        Repeats a linear gradient
+repeating-radial-gradient()	        Repeats a radial gradient
+*/
+
+/*CSS Gradients*/
+/*linear-gradient() Function*/
+#grad {
+  background-image: linear-gradient(to bottom, red, green);
+}
+
+/*Direction - Bottom to Top*/
+#grad {
+    background-image: linear-gradient(to top, red, green);
+}
+
+/*Direction - Left to Right*/
+#grad {
+    background-image: linear-gradient(to right, red, green);
+}
+
+/*Direction - Diagonal*/
+#grad {
+    background-image: linear-gradient(to bottom right, red, green);
+}
+
+/*Linear Gradient - Using Angles*/
+#grad {
+    background-image: linear-gradient(180deg, red, green);
+}
+
+/*Linear Gradient - Multiple Color Stops*/
+#grad {
+    background-image: linear-gradient(red, green, blue)
+}
+/*Linear Gradient - Multiple Color Stops( rainbow and some text)*/
+#grad {
+  background-image: linear-gradient(to right, red,orange,yellow,green,blue,indigo,violet);
+}
+
+/*Linear Gradient - Transparency */
+#grad {
+    background-image: linear-gradient(to right, rgba(255,0,0,0), rgba(255,0,0,1));
+}
+
+/*repeating-linear-gradient() Function*/
+#grad {
+    background-image: repeating-linear-gradient(red, green 10%, blue 20%);
+}
+
+/*CSS Radial Gradients*/
+/*Radial Gradient - Evenly Spaced Color Stops (this is default)*/
+#grad {
+    background-image: radial-gradient(red, green, blue);
+}
+
+/*Radial Gradient - Differently Spaced Color Stops*/
+#grad {
+    background-image: radial-gradient(red 5%, green 15%, blue 60%);
+}
+
+/*Radial Gradient - Set Shape*/
+#grad {
+    background-image: radial-gradient(circle, red, green, blue);
+}
+
+/*Radial Gradient - The size Parameter*/
+#grad1 {
+    background-image: radial-gradient(closet-side at 70% 60%, red, green, blue);
+}
+#grad2 {
+    background-image: radial-gradient(farthest-side at 70% 60%, red, green, blue);
+}
+
+/*repeating-radial-gradient() Function*/
+#grad {
+    background-image: repeating-radial-gradient(red, green 10%, blue 15%);
+}
+
+/*CSS Conic Gradients*/
+/*Conic Gradient: Three Colors*/
+#grad {
+    background-image: conic-gradient(red, green, blue);
+}
+
+/*Conic Gradient: Five Colors*/
+#grad {
+    background-image: conic-gradient(red, green, blue, black, white);
+}
+
+/*Conic Gradient: Three Colors and Degrees*/
+#grad {
+    background-image: conic-gradient(red 45deg, green 90deg, blue 210deg);
+}
+
+/*Create Pie Charts*/
+#grad {
+    background-image: conic-gradient(red, green, blue, black, white);
+    border-radius: 50%;
+}
+/*Create Pie Charts(defined degrees)*/
+#grad {
+    background-image: conic-gradient(red 0deg, red 90deg, green 90deg, green 180deg, blue 180deg, blue 270deg, black 270deg);
+    border-radius: 50%;
+}
+
+/*Conic Gradient With Specified From Angle*/
+#grad {
+    background-image: conic-gradient(from 90degt, red, green, blue);
+}
+
+/*Conic Gradient With Specified Center Position*/
+#grad {
+    background-image: conic-gradient(at 60% 45%, red, green, blue);
+}
+
+/*repeating-conic-gradient() Function*/
+#grad {
+    background-image: repeating-conic-gradient(red 10%, green 20%,);
+    border-radius: 50%;
+}
+/*repeating-conic-gradient() Function(defined color-starts and color-stops)*/
+#grad {
+    background-image: repeating-conic-gradient(red 0deg, green 10deg, 20deg, blue 20deg 30deg);
+    border-radius: 50%;
+}
