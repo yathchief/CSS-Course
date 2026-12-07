@@ -1,0 +1,28 @@
+/*CSS @font-face Descriptors*/
+/*
+Descriptor------------Description
+font-family	        Required. Defines a name for the font
+src	                Required. Defines the URL of the font file
+font-stretch    	Optional. Defines how the font should be stretched. Default is "normal"
+font-style	        Optional. Defines how the font should be styled. Default is "normal"
+font-weight	        Optional. Defines the weight of the font. Default is "normal"
+font-display	    Optional. Defines how the font loads and displays. Default is "auto"
+unicode-range	    Optional. Defines the range of UNICODE characters the font supports. Default is "U+0-10FFFF"
+*/
+
+/*CSS Custom Fonts*/
+/*Use Your Custom Font*/
+@font-face {
+    font-family: myfont;
+    src: url(myfonturl);
+}
+p {
+    font-family: myfont;
+}
+
+/*Bold Custom Font*/
+@font-face {
+    font-family: myfont;
+    src: url(myfont);
+    font-weight: bold;
+}

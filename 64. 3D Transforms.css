@@ -1,0 +1,220 @@
+/*CSS Transform Properties*/
+/*
+Property--------------------Description
+transform	                Applies a 2D or 3D transformation to an element
+transform-origin	        Allows you to change the position on transformed elements
+transform-style         	Specifies how nested elements are rendered in 3D space
+perspective             	Defines the distance between the user's viewpoint and the element
+perspective-origin      	Specifies the bottom position of 3D elements
+backface-visibility     	Defines whether or not an element should be visible when not facing the screen
+*/
+
+/*Core 3D Transform Functions*/
+/*
+Function----------------Description
+rotateX()	            Rotates an element around its horizontal axis (x-axis)
+rotateY()	            Rotates an element around its vertical axis (y-axis)
+rotateZ()           	Rotates an element around the depth axis (z-axis)
+perspective()	        Defines the distance between the user's viewpoint and the element
+translateZ()        	Moves an element closer or further
+scaleZ()	            Scales the element's depth along the z-axis
+*/
+
+/*CSS 3D Transforms*/
+/*rotateX() Function*/
+.box {
+    transform: rotate(50deg);
+}
+
+/*rotateY() Function*/
+.box {
+ transform: rotateY(45deg);
+}
+
+/*rotateZ() Function*/
+.box {
+ transform: rotateZ(45deg);
+}
+
+/*translateZ() Function*/
+.box {
+ transform: translateZ(-100px);
+}
+
+/*CSS 3D Transforms - Perspective*/
+/*Using the perspective Property*/
+.container {
+    width: 200px;
+    height: 200px;
+    border: 1px solid lightblue;
+    margin: 30px;
+    perspective: 500px;
+}
+.box {
+    width: 100%;
+    height: 100%;
+    background-color: red;
+    transform: rotateY(45deg);
+}
+
+/*Using the perspective() Function*/
+.container {
+    width: 200px;
+    height: 200px;
+    border: 1px solid lightblue;
+    margin: 30px;
+}
+.box {
+    width: 100%;
+    height: 100%;
+    background-color: red;
+    transform: perspective(500px) rotateY(45deg);
+}
+
+/*CSS 3D Transforms - Card Flip*/
+/*Card Flip HTML*/ /*Full Example of Card Flip*/
+/*
+<div class="container">
+  <div class="card">
+    <div class="face front"><h2>Front</h2></div>
+    <div class="face back"><h2>Back</h2></div>
+  </div>
+</div>
+*/
+.container {
+  width: 200px;
+  height: 250px;
+  perspective: 600px;
+}
+.card {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  transition: transform 1s;
+  transform-style: preserve-3d;
+}
+.face {
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  backface-visibility: hidden;
+  text-align: center;
+}
+.front {
+  background: green;
+}
+.back {
+  background: red;
+  transform: rotateY(180deg);
+}
+.container:hover .card {
+  transform: rotateY(180deg);
+}
+
+/*CSS 3D Transforms - 3D Cube*/
+/*A Rotating 3D Cube HTML*/ /*Full Example of Rotating 3D Cube*/
+/*
+<div class="container">
+  <div class="cube">
+    <div class="face front">front</div>
+    <div class="face back">back</div>
+    <div class="face right">right</div>
+    <div class="face left">left</div>
+    <div class="face top">top</div>
+    <div class="face bottom">bottom</div>
+  </div>
+</div>
+*/
+.container {
+    width: 200px;
+    height: 200px;
+    margin: 100px auto;
+    perspective: 600px;
+}
+.cube {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    transform-style: preserve-3d;
+    animation: spin 12s infinite linear;
+}
+.face {
+    position: absolute;
+    width: 200px;
+    height: 200px;
+    border: 2px solid white;
+    line-height: 200px;
+    text-align: center;
+    font-size: 30px;
+    font-weight: bold;
+    color: white;
+    background: rgba(255, 0, 0, 0.5);
+}
+.front { transform: rotateY( 0deg) translateZ(100px); }
+.back { transform: rotateY(180deg) translateZ(100px); }
+.left { transform: rotateY(-90deg) translateZ(100px); }
+.right { transform: rotateY( 90deg) translateZ(100px); }
+.top { transform: rotateX( 90deg) translateZ(100px); }
+.bottom { transform: rotateX(-90deg) translateZ(100px); }
+@keyframes spin {
+  from { transform: rotateX(0deg) rotateY(0deg); }
+  to { transform: rotateX(360deg) rotateY(360deg); }
+}
+
+/*CSS 3D Transforms - 3D Carousel*/
+/*A Rotating 3D Carousel HTML*/ /*Full Example of Rotating 3D Carousel*/
+/*
+<div class="container">
+  <div class="carousel">
+    <div class="card" style="--index:0;">1</div>
+    <div class="card" style="--index:1;">2</div>
+    <div class="card" style="--index:2;">3</div>
+    <div class="card" style="--index:3;">4</div>
+    <div class="card" style="--index:4;">5</div>
+    <div class="card" style="--index:5;">6</div>
+  </div>
+</div>
+*/
+:root {
+  --card-width: 200px;
+  --card-height: 200px;
+  --total-items: 6;
+  --radius: 173px; /* Calculated radius for 6 cards */
+}
+.container {
+  width: var(--card-width);
+  height: var(--card-height);
+  margin: 80px auto;
+  perspective: 1000px;
+}
+.carousel {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  transform-style: preserve-3d;
+  animation: spin 20s infinite linear;
+}
+.card {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  left: 0;
+  top: 0;
+  background: linear-gradient(to bottom, red, yellow);
+  color: white;
+  font-size: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  transform:
+    rotateY(calc(var(--index) * (360deg / var(--total-items))))
+    translateZ(var(--radius));
+}
+@keyframes spin {
+  from { transform: rotateY(0deg); }
+  to { transform: rotateY(360deg); }
+}
+.carousel:hover {
+  animation-play-state: paused;
+}

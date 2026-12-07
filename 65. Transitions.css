@@ -1,0 +1,62 @@
+/*CSS Transition Properties*/
+/*
+Property-------------------------------Description
+transition	                          A shorthand property for setting the four transition properties into a single property
+transition-delay                	  Specifies a delay (in seconds) for the transition effect
+transition-duration	                  Specifies how many seconds or milliseconds a transition effect takes to complete
+transition-property	                 Specifies the name of the CSS property the transition effect is for
+transition-timing-function      	Specifies the speed curve of the transition effect
+*/
+
+/*CSS Transitions*/
+/*transition Property*/
+div {
+    width: 100px;
+    height: 100px;
+    background-color: red;
+    transition: width 2s;
+}
+
+/*Trigger the Transition*/
+div:hover {
+    width: 300px;
+}
+
+/*Change Multiple Property Values*/
+div {
+  transition: width 2s, height 4s, background-color 3s;
+}
+
+/*CSS Transition Timing*/
+/*Transition Speed Curve*/
+#div1 {transition-timing-function: linear;}
+#div2 {transition-timing-function: ease;}
+#div3 {transition-timing-function: ease-in;}
+#div4 {transition-timing-function: ease-out;}
+#div5 {transition-timing-function: ease-in-out;}
+
+/*Transition Delay*/
+div {
+  transition-delay: 1s;
+}
+
+/*Transition + Transform*/
+div {
+  transition: width 2s, height 2s, background-color 2s, transform 2s;
+}
+/*Transition + Transform + button*/
+button {
+  transition: background-color 1s ease-out, transform 1s ease-out;
+}
+
+/*More Transition Examples*/
+div {
+  transition-property: width;
+  transition-duration: 2s;
+  transition-timing-function: linear;
+  transition-delay: 1s;
+}
+/*More Transition Examples(shorthand property)*/
+div {
+  transition: width 2s linear 1s;
+}

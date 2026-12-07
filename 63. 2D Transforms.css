@@ -1,0 +1,90 @@
+/*CSS Transform Properties*/
+/*
+Property-----------------Description
+transform	            Applies a 2D or 3D transformation to an element
+transform-origin    	Allows you to change the position on transformed elements
+*/
+
+/*CSS 2D Transform Functions*/
+/*
+Function----------------Description
+matrix()	            Defines a 2D transformation, using a matrix of six values
+translate()         	Defines a 2D translation, moving the element along the X- and the Y-axis
+translateX()        	Defines a 2D translation, moving the element along the X-axis
+translateY()        	Defines a 2D translation, moving the element along the Y-axis
+scale()	                Defines a 2D scale transformation, scaling the elements width and height
+scaleX()	            Defines a 2D scale transformation, scaling the element's width
+scaleY()	            Defines a 2D scale transformation, scaling the element's height
+rotate()            	Defines a 2D rotation, the angle is specified in the parameter
+skew()	                Defines a 2D skew transformation along the X- and the Y-axis
+skewX()             	Defines a 2D skew transformation along the X-axis
+skewY()	                Defines a 2D skew transformation along the Y-axis
+*/
+
+/*CSS 2D Transforms*/
+/*translate() Function*/
+div {
+    transform: translate(50px, 100px);
+}
+
+/*rotate() Function*/
+div {
+    transform: rotate(20deg);
+}
+/*rotate() Function( negative)*/
+div {
+    transform: rotate(-20deg);
+}
+
+/*CSS 2D Transform Scale*/
+/*scale() Function*/
+div {
+    transform: scale(2, 3);
+}
+/*scale() Function(half of its original width and height)*/
+div {
+    transform: scale(0.5, 0.5);
+}
+
+/*scaleX() Function*/
+div {
+    transform: scaleX(2);
+}
+/*scaleX() Function(decreases)*/
+div {
+    transform: scaleX(0.5);
+}
+
+/*scaleY() Function*/
+div {
+    transform: scaleY(3);
+}
+/*scaleY() Function(decreases)*/
+div {
+    transform: scaleY(0.5);
+}
+
+/*CSS 2D Transform Skew / Matrix*/
+/*skewX() Function*/
+div {
+    transform: skewX(20deg);
+}
+
+/*skewY() Function*/
+div {
+  transform: skewY(20deg);
+}
+
+/*skew() Function*/
+div {
+  transform: skew(20deg, 10deg);
+}
+/*skew() Function(20 degrees along the X-axis)*/
+div {
+  transform: skew(20deg);
+}
+
+/*matrix() Function*/
+div {
+  transform: matrix(1, -0.3, 0, 1, 0, 0);
+}
