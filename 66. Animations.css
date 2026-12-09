@@ -1,3 +1,18 @@
+/*CSS Animation Properties*/
+/*
+Property--------------------------Description
+@keyframes	                      Specifies the animation code
+animation	                      A shorthand property for setting all the animation properties
+animation-delay	                  Specifies a delay for the start of an animation
+animation-direction	             Specifies whether an animation should be played forwards, backwards or in alternate cycles
+animation-duration	             Specifies how long time an animation should take to complete one cycle
+animation-fill-mode	            Specifies a style for the element when the animation is not playing (before it starts, after it ends, or both)
+animation-iteration-count	    Specifies the number of times an animation should be played
+animation-name	                Specifies the name of the @keyframes animation
+animation-play-state	        Specifies whether the animation is running or paused
+animation-timing-function	    Specifies the speed curve of the animation
+*/
+
 /*CSS Animations*/
 /*@keyframes Rule*/
 @keyframes myAnimation {
@@ -11,7 +26,7 @@ div {
     animation-name: myAnimation;
     animation-duration: 10s;
 }
-
+/*@keyframes Rule(Full form)*/
 @keyframes myAnimation {
     0% {background-color: red; left:0px; top:0px;}
     25% {background-color: green; left:200px; top:0px;}
@@ -26,4 +41,134 @@ div {
     background-color: red;
     animation-name: myAnimation;
     animation-duration: 10s;
+}
+
+/*CSS Animation Timing*/
+/*animation-delay Property*/
+div {
+    width: 100px;
+    height: 100px;
+    position: relative;
+    background-color: red;
+    animation-name: myAnimation;
+    animation-duration: 10s;
+    animation-delay: 5s;
+}
+/*animation-delay Property(Negative values)*/
+div {
+    width: 100px;
+    height: 100px;
+    position: relative;
+    background-color: red;
+    animation-name: myAnimation;
+    animation-duration: 10s;
+    animation-delay: -5s;
+}
+
+/*animation-iteration-count Property*/
+div {
+    width: 100px;
+    height: 100px;
+    position: relative;
+    background-color: red;
+    animation-name: myAnimation;
+    animation-duration: 10s;
+    animation-iteration-count: 5;
+}
+/*animation-iteration-count Property(infinite)*/
+div {
+    width: 100px;
+    height: 100px;
+    position: relative;
+    background-color: red;
+    animation-name: myAnimation;
+    animation-duration: 10s;
+    animation-iteration-count: infinite;
+}
+
+/*animation-timing-function Property*/
+#div1 {animation-timing-function: linear;}
+#div2 {animation-timing-function: ease;}
+#div3 {animation-timing-function: ease-in;}
+#div4 {animation-timing-function: ease-in-out;}
+
+
+/*CSS Animation Properties*/
+/*animation-direction Property(reverse)*/
+div {
+    width: 100px;
+    height: 100px;
+    position: relative;
+    background-color: red;
+    animation-name: myAnimation;
+    animation-duration: 10s;
+    animation-direction: reverse;
+}
+/*animation-direction Property(alternate)*/
+div {
+    width: 100px;
+    height: 100px;
+    position: relative;
+    background-color: myAnimation;
+    animation-duration: 10s;
+    animation-iteration-count: 5;
+    animation-direction: alternate;
+}
+/*animation-direction Property(alternat-reverse)*/
+div {
+    width: 100px;
+    height: 100px;
+    position: relative;
+    background-color: red;
+    animation-name: myAnimation;
+    animation-duration: 10s;
+    animation-iteration-count: 5;
+    animation-direction: alternate-reverse;
+}
+
+/*animation-fill-mode Property(forwards)*/
+div {
+    width: 100px;
+    height: 100px;
+    background-color: red;
+    position: relative;
+    animation-name: myAnimtion;
+    animation-duration: 10s;
+    animation-fill-mode: forwards;
+}
+/*animation-fill-mode Property(backwards)*/
+div {
+    width: 100px;
+    height: 100px;
+    background-color: red;
+    position: relative;
+    animation-name: myAnimation;
+    animation-duration: 10s;
+    animation-delay: 5s;
+    animation-fill-mode: backwards;
+}
+/*animation-fill-mode Property(both)*/
+div {
+    width: 100px;
+    height: 100px;
+    background-color: red;
+    position: relative;
+    animation-name: myAnimation;
+    animation-duration: 10s;
+    animation-delay: 5s;
+    animation-fill-mode: both;
+}
+
+/*Animation Shorthand Property*/
+div {
+    animation-name: myAnimation;
+    animation-duration: 5s;
+    animation-timing-function: linear;
+    animation-delay: 10s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+/*Animation Shorthand Property(shorthand)*/
+div{
+    animation: myAnimation 10s linear 5s infinite alternate;
 }
