@@ -1,0 +1,48 @@
+/*CSS Properties and Functions*/
+/*
+
+Property/Function-----------Description
+clip-path	                Lets you clip an element to a basic shape or to an SVG source
+shape-outside	            Lets you define a shape for the wrapping of the inline content
+circle()	                Defines a circle with a radius and a position
+ellipse()	                Defines an ellipse with two radii x and y
+polygon()	                Defines a polygon
+*/
+
+/*CSS Image Shapes*/
+/*clip-path and the circle() Function*/
+img {
+    clip-path: circle(50%);
+}
+/*clip-path and the circle() Function(Clip an image to a circle with 50% radius and position the center of the circle to the right)*/
+img {
+    clip-path: circle(50% at right);
+}
+
+/*shape-outside and circle()*/
+img {
+    float: left;
+    clip-path: circle(40%);
+    shape-rendering: circle(45%);
+}
+
+/*clip-path and ellipse()*/
+img {
+    clip-path: ellipse(50% 35%);
+}
+/*Clip an image to an ellipse with 50% radius x and 35% radius y, and position the center of the ellipse to the right*/
+img {
+    clip-path: ellipse(50% 35% at right);
+}
+
+/*shape-outside and ellipse()*/
+img {
+    float: left;
+    clip-path: ellipse(40% 50%);
+    shape-outside: ellipse(45% 50%);
+}
+
+/*polygon() Function*/
+img {
+    clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%);
+}
