@@ -7,5 +7,101 @@
     cursor: pointer;
 }
 .tooltiptext {
-    
+    visibility: hidden;
+    width: 150px;
+    background-color: red;
+    color: #ffffff;
+    text-align: center;
+    padding: 10px 0;
+    border-radius: 10px;
+    position: absolute;
+    z-index: 1;
+}
+.tooltip:hover .tooltiptext {
+    visibility: visible;
+}
+
+/*Positioning the Tooltip(Right-aligned tooltip)*/
+.tooltiptext {
+    top: -5px;
+    left: 105%;
+}
+/*Positioning the Tooltip(Left-aligned tooltip)*/
+.tooltiptext {
+    top: -5px;
+    right: 105%;
+
+}
+
+/*Top- and Bottom-aligned Tooltip(Top-aligned tooltip)*/
+.tooltiptext {
+    width: 130px;
+    bottom: 100%;
+    left: 65%;
+    margin-left: -65px;
+}
+/*Top- and Bottom-aligned Tooltip(Bottom-aligned tooltip)*/
+.tooltiptext {
+    width: 130px;
+    top: 100%;
+    left: 50%;
+    margin-left: -65px;
+}
+
+/*Fade-in Tooltip*/
+.tooltiptext {
+    opacity: 0;
+    transition: opacity 2s;
+}
+.tooltip:hover .tooltiptext {
+    opacity: 1;
+}
+
+/*CSS Tooltip Arrows*/
+/*Bottom Arrow*/
+.tooltiptext::after {
+    content: " ";
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    margin-left: -5px;
+    border-width: 5px;
+    border-style: solid;
+    border-color: red transparent transparent transparent;
+}
+
+/*Top Arrow*/
+.tooltiptext::after {
+    content: " ";
+    position: absolute;
+    bottom: 100%;
+    left: 50%;
+    margin-left: -5px;
+    border-width: 5px;
+    border-style: solid;
+    border-color: transparent transparent red transparent;
+}
+
+/*Left Arrow*/
+.tooltiptext::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    right: 100%;
+    margin-top: -5px;
+    border-width: 5px;
+    border-style: solid;
+    border-color: transparent red transparent transparent;
+}
+
+/*Right Arrow*/
+.tooltiptext::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 100%;
+    margin-top: -5px;
+    border-width: 5px;
+    border-style: solid;
+    border-color: transparent transparent transparent red;
 }

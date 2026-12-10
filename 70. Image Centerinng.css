@@ -1,0 +1,39 @@
+/*CSS Centering Images*/
+/*Center an Image Horizontally*/
+/*1. Using margin: auto*/
+img {
+    display: block;
+    margin: auto;
+    width: 50%;
+}
+/*2. Using display: flex*/
+div {
+    display: flex;
+    justify-content: center;
+}
+img {
+    width: 50%;
+}
+
+/*Vertical and Horizontal Centering*/
+/*1. Using display: flex*/
+div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 600px;
+    border: 1px solid black;
+}
+img {
+    width: 50%;
+}
+/*2. Using display: grid*/
+div {
+    display: grid;
+    place-items: center;
+    height: 600px;
+    border: 1px solid black;
+}
+img {
+    width: 50%;
+}
