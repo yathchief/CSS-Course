@@ -1,2 +1,119 @@
+/*CSS All Masking Properties*/
+/*
+Property---------------Description
+mask-clip	            Specifies which area is affected by a mask image
+mask-composite	        Specifies a compositing operation used on the current mask layer with the mask layers below it
+mask-image	            Specifies an image to be used as a mask layer for an element
+mask-mode	            Specifies whether the mask layer image is treated as a luminance mask or as an alpha mask
+mask-origin         	Specifies the origin position (the mask position area) of a mask layer image
+mask-position	        Sets the starting position of a mask layer image (relative to the mask position area)
+mask-repeat	            Specifies how the mask layer image is repeated
+mask-size	            Specifies the size of a mask layer image
+mask-type	            Specifies whether an SVG <mask> element is treated as a luminance mask or as an alpha mask
+*/
+
 /*CSS Masking*/
 /*Use a PNG Image as the Mask Layer*/
+.mask1 {
+    -webkit-mask-image:url(image.png);
+    mask-image: url(image.png);
+    mask-repeat: no-repeat;
+}
+/*Repeat the Mask Layer Image*/
+.mask1 {
+    -webit-mask-image: url(image.png);
+    mask-image: url(image.png);
+}
+/*Position the Mask Layer Image*/
+.mask1 {
+    -webkit-mask-image: url(image.png);
+    mask-image: url(image.png);
+    mask-repeat: no-repeat;
+    mask-position: center;
+}
+
+/*CSS Gradient Mask Layers*/
+/*Linear Gradient Mask Layer*/
+.mask1 {
+    -webkit-mask-image: linear-gradient(black, tranparent);
+    mask-image: linear-gradient(black, tranparent);
+}
+/*Use a linear gradient along with text masking as a mask layer*/
+.mask1 {
+    max-width: 600px;
+    height: 400px;
+    background: url(image.png) no-repeat;
+    -webkit-mask-image: linear-gradient(black, tranparent);
+    mask-image: linear-gradient(black, tranparent);
+}
+
+/*Radial Gradient Mask Layer - Circle*/
+.mask2 {
+    -webkit-mask-image: radial-gradient(circle, black 50%, rgba(0, 0, 0, 0.5) 50%);
+    mask-image: redial-gradient(circle, black 50%, rgba(0, 0, 0, 0.5) 50%);
+}
+
+/*Radial Gradient Mask Layer - Ellipse*/
+.mask3 {
+    -webkit-mask-image: radial-gradient(ellipse, black 50%, rgba(0, 0, 0, 0.5)50%);
+    mask-image: radial-gradient(ellipse, black 50%, rgba(0, 0, 0, 0.5)50%);
+}
+
+/*Conic Gradient Mask Layer*/
+.mask3 {
+    -webkit-mask-image: conic-gradient(black 0deg, tranparent 360deg);
+    mask-image: conic-gradient(black 0deg, tranparent 360deg);
+}
+
+/*CSS SVG Mask Layers*/
+/*SVG Mask Layer - Circle*/
+/*
+<svg width="600" height="400" xmlns="http://www.w3.org/2000/svg">
+  <mask id="svgmask1">
+    <circle r="150" cx="200" cy="200" fill="#ffffff" />
+  </mask>
+  <image xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="img_5terre.jpg" mask="url(#svgmask1)"></image>
+</svg>
+*/
+
+/*SVG Mask Layer - Ellipse*/
+/*
+<svg width="600" height="400" xmlns="http://www.w3.org/2000/svg">
+  <mask id="svgmask1">
+    <ellipse cx="220" cy="150" rx="200" ry="100" fill="#ffffff" />
+  </mask>
+  <image xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="img_5terre.jpg" mask="url(#svgmask1)"></image>
+</svg>
+*/
+
+/*SVG Mask Layer - Triangle*/
+/*
+<svg width="600" height="400" xmlns="http://www.w3.org/2000/svg">
+  <mask id="svgmask1">
+    <polygon fill="#ffffff" points="200 0, 400 400, 0 400"></polygon>
+  </mask>
+  <image xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="img_5terre.jpg" mask="url(#svgmask1)"></image>
+</svg>
+*/
+
+/*SVG Mask - Star*/
+/*
+<svg width="600" height="400" xmlns="http://www.w3.org/2000/svg">
+  <mask id="svgmask1">
+    <polygon fill="#ffffff" points="100,10 40,198 190,78 10,78 160,198"></polygon>
+  </mask>
+  <image xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="img_5terre.jpg" mask="url(#svgmask1)"></image>
+</svg>
+*/
+
+/*SVG Mask - Multiple Circles*/
+/*
+<svg width="600" height="400" xmlns="http://www.w3.org/2000/svg">
+  <mask id="svgmask1">
+    <circle fill="#ffffff" cx="75" cy="75" r="75"></circle>
+    <circle fill="#ffffff" cx="80" cy="260" r="75"></circle>
+    <circle fill="#ffffff" cx="270" cy="160" r="75"></circle>
+  </mask>
+  <image xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="img_5terre.jpg" mask="url(#svgmask1)"></image>
+</svg>
+*/
