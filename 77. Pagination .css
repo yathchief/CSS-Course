@@ -1,0 +1,67 @@
+/*Pagination Subpages*/
+/*
+Pagination Styles - hover effects, transitions, breadcrumbs
+*/
+
+/*CSS Pagination Examples*/
+/*CSS Pagination*/
+.pagination {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    padding: 0px;
+}
+.pagination li a {
+    display: block;
+    padding: 8px 10px;
+    text-decoration: none;
+    border: 1px solid gray;
+    color: black;
+    margin: 0 5px;
+    border-radius: 5px
+}
+
+/*Pagination With an Active Class*/
+.pagination {
+    background-color: #4CAF50;
+    color: white;
+}
+
+/*Pagination With a Disabled Class*/
+.pigination li a.disabled {
+    color: #dddddd;
+    cursor: not-allowed;
+    pointer-events: none;
+}
+
+/*CSS Pagination Styles*/
+/*Pagination with Hover Effect*/
+.pagination li a:hover:not(.active) {
+    background-color: lightgrey;
+}
+
+/*Transition Effect on Hover*/
+.pigination li a {
+    display: block;
+    padding: 10px 15px;
+    text-decoration: none;
+    border: 1px solid gray;
+    color: black;
+    margin: 0 4px;
+    border-radius: 5px;
+    transition: background-color 1s;
+}
+
+/*Breadcrumb Pagination*/
+ul.breadcrumb {
+    padding: 10px;
+    list-style: none;
+    background-color: #eee;
+}
+ul.breadcrumb li {display: inline;}
+ul.breadcrumb li a {color: green;}
+ul.breadcrumb li+li:before{
+    padding: 10px;
+    color: black;
+    content: "/\00a0";
+}

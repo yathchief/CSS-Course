@@ -1,0 +1,54 @@
+/*CSS Multi-columns Properties*/
+/*
+Property----------------Description
+column-count	        Specifies the number of columns an element should be divided into
+column-fill	            Specifies how to fill columns
+column-gap	            Specifies the gap between the columns
+column-rule	            A shorthand property for setting all the column-rule-* properties
+column-rule-color	    Specifies the color of the rule between columns
+column-rule-style	    Specifies the style of the rule between columns
+column-rule-width	    Specifies the width of the rule between columns
+column-span	            Specifies how many columns an element should span across
+column-width	        Specifies a suggested, optimal width for the columns
+columns	                A shorthand property for setting column-width and column-count
+*/
+
+/*CSS Multiple Columns*/
+/*Create Multiple Columns*/
+div {
+    column-count: 10;
+}
+
+/*Column Gap*/
+div {
+    column-gap: 50px;
+}
+
+/*CSS Column Rules*/
+/*Column Rule*/
+div { 
+    column-rule-style: solid;
+}
+/*Column Rule width*/
+div{
+    column-rule-width: 1px;
+}
+/*Column Rule color*/
+div {
+    column-rule-color: red;
+}
+/*Column Rule all*/
+div {
+    column-rule: 1px solid red;
+}
+
+/*Column Span*/
+h2 {
+    column-span: all;
+    text-align: center;
+}
+
+/*Column Width*/
+div {
+    column-width: 100px;
+}
