@@ -1,2 +1,6 @@
 /*CSS Flex Container*/
 /*flex-direction Property*/
+.flex-container {
+    display: flex;
+    flex-direction: row;
+}
