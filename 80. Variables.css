@@ -1,0 +1,137 @@
+/*CSS Variables - var() Function*/
+/*
+
+Function------Description
+var()           	Inserts the value of a CSS variable
+*/
+
+/*Declare a Variable*/
+/*
+Value--Description
+name	Required. The variable name (must start with two dashes)
+value	Optional. The fallback value (used if the variable is not found)
+*/
+
+/*CSS variables can have a global or local scope.
+Global variables can be accessed through the entire document, while local variables can be used only inside the selector where it is declared.
+To create a global variable, declare it inside the :root selector. The :root selector matches the document's root element.
+To create a local variable, declare it inside the selector that is going to use it.
+A CSS variable name must begin with two dashes (--) and is case sensitive!
+*/
+:root {
+  --primary-bg-color: green; /* global scope */
+}
+.note {
+  --note-bg: yellow; /* local scope */
+}
+/*Variables Example*/
+:root {
+  --primary-bg-color: #1e90ff;
+  --primary-color: #ffffff;
+}
+body {
+  background-color: var(--primary-bg-color);
+}
+.container {
+  color: var(--primary-bg-color);
+  background-color: var(--primary-color);
+  padding: 15px;
+}
+.container h2 {
+  border-bottom: 2px solid var(--primary-bg-color);
+}
+.container .note {
+  border: 1px solid var(--primary-bg-color);
+  padding: 10px;
+}
+
+/*CSS Overriding Variables*/
+/*Override Global Variable With Local Variable*/
+:root {
+  --primary-bg-color: #1e90ff;
+  --primary-color: #ffffff;
+}
+body {
+  background-color: var(--primary-bg-color);
+}
+.container {
+  color: var(--primary-bg-color);
+  background-color: var(--primary-color);
+  padding: 15px;
+}
+.container h2 {
+  border-bottom: 2px solid var(--primary-bg-color);
+}
+.container .note {
+  --primary-bg-color: red; /* local variable will override global */
+  border: 1px solid var(--primary-bg-color);
+  padding: 10px;
+}
+
+/*Add a New Local Variable*/
+:root {
+  --primary-bg-color: #1e90ff;
+  --primary-color: #ffffff;
+}
+body {
+  background-color: var(--primary-bg-color);
+}
+.container {
+  color: var(--primary-bg-color);
+  background-color: var(--primary-color);
+  padding: 15px;
+}
+.container h2 {
+  border-bottom: 2px solid var(--primary-bg-color);
+}
+.container .note {
+  --note-border-color: red; /* new local variable */
+  border: 1px solid var(--note-border-color);
+  padding: 10px;
+}
+
+/*CSS Variables and JavaScript*/
+/*Change Variables With JavaScript*/
+/*
+<script>
+// Get the root element
+var r = document.querySelector(':root');
+// Function for getting a variable value
+function myFunction_get() {
+  // Get the styles (properties and values) for the root
+  var rs = getComputedStyle(r);
+  // Alert the value of the --primary-bg-color variable
+  alert("The value of --primary-bg-color is: " + rs.getPropertyValue('--primary-bg-color'));
+}
+// Function for setting a variable value
+function myFunction_set() {
+  // Set the value of variable --primary-bg-color to another value (in this case "green")
+  r.style.setProperty('--primary-bg-color', 'green');
+}
+</script>
+*/
+
+/*CSS Variables in Media Queries*/
+/*Variables in Media Queries*/
+:root {
+  --primary-bg-color: #1e90ff;
+  --primary-color: #ffffff;
+}
+body {
+  background-color: var(--primary-bg-color);
+}
+.container {
+  --fontsize: 20px;
+  color: var(--primary-bg-color);
+  background-color: var(--primary-color);
+  padding: 15px;
+  font-size: var(--fontsize);
+}
+.container h2 {
+  border-bottom: 2px solid var(--primary-bg-color);
+}
+@media screen and (min-width: 450px) {
+  .container {
+    --fontsize: 40px;
+  }
+}

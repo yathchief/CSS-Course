@@ -1,0 +1,44 @@
+/*CSS User Interface Properties*/
+/*
+Property------------Description
+outline-offset	            Adds space between an outline and the edge or border of an element
+resize	                        Specifies whether or not an element is resizable by the user
+*/
+
+/*CSS User Interface*/
+/*Resize - Only Width*/
+div {
+    resize: horizontal;
+    overflow: auto;
+}
+/*Resize - Only Height*/
+div {
+    resize: vertical;
+    overflow: auto;
+}
+
+/*Resize - Both Width and Height*/
+div {
+    resize: both;
+    overflow: auto;
+}
+
+/*Disable Resize in Textarea*/
+textarea {
+    resize: none;
+}
+
+/*Outline Offset*/
+div .ex1 {
+    margin: 20px;
+    border: 1px solid red;
+    outline: 5px solid green;
+    outline-offset: 20px;
+}
+div .ex2 {
+    margin: 10px;
+    border: 1px solid blue;
+    outline: 5px dashed cadetblue;
+    outline-offset: 5px;
+}
+

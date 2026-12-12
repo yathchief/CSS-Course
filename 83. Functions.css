@@ -1,0 +1,80 @@
+/*CSS Functions*/
+/*calc() Function*/
+.container {
+    width: calc(100% - 150%);
+    border: 1px solid black;
+    padding: 10px;
+}
+
+/*var() Function*/
+:root {
+    --main-bg-color: liner;
+    --main-txt-color: gray;
+    --main-padding: 10px;
+}
+#div1 {
+    background-color: var(--main-bg-color);
+    color: var(--main-txt-color);
+    padding: var(--main-padding);
+}
+
+/*rgb() Function with Opacity*/
+button {
+    background: rgb(255 0 0 / 0.3);
+    padding: 10px;
+}
+
+/*hsl() Function*/
+#p1 {background-color:hsl(120 100% 50%);}
+#p2 {background-color:hsl(120 100% 75%);}
+#p3 {background-color:hsl(120 100% 25%);}
+/*hsl() Function(HSL colors with opacity)*/
+#p1 {background-color:hsl(120 100% 25% / 20%);}
+#p2 {background-color:hsl(290 60% 70% / 0.3);}
+
+/*min() Function*/
+#div1 {
+    width: min(50%, 300px);
+}
+
+/*max() Function*/
+#div1 {
+    width: max(50%, 300px);
+}
+
+/*clamp() Function*/
+div {
+    font-size: clamp(1rem, 2.5vw, 2rem);
+}
+
+/*url() Function*/
+body {
+    background-image: url("image.png");
+}
+
+/*attr() Function*/
+blockquote:after {
+    content: " (source: attr(cite) ";
+    color: hotpink;
+}
+
+/*rotate() Function*/
+#myDiv1 {
+    transform: rotate(25deg);
+}
+#myDiv2 {
+    transform: rotate(45deg);
+}
+#myDiv3 {
+    transform: rotate(-45deg);
+}
+
+/*scale() Function*/
+img:hover {
+    transform: scale(1.1);
+}
+
+/*perpective() Function*/
+.box {
+    transform: perspective(500px) rotate(45deg);
+}
