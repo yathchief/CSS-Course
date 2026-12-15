@@ -51,4 +51,53 @@ place-self	            A shorthand property for the align-self and the justify-s
 .item1 {
     grid-area: myHeader;
 }
+/*Naming Grid Items with grid-area("myHeader" span three columns in a five columns grid layout)*/
+.container {
+    display: grid;
+    grid-template-areas: "myHeader myHeader myHeader . .";
+}
+item1 {
+    grid-area: myHeader;
+}
+/*Naming Grid Items with grid-area( "myHeader" span two columns and two rows)*/
+.container {
+    display: grid;
+    grid-template-areas: 
+    "myHeader myHeader. . . "
+    "myHeader myHeader. . . ";   
+}
+.item1 {
+    grid-area: myHeader;
+}
 
+/*Make a ready-to-use Webpage Template*/
+.item1 {grid-area: header;}
+.item2 {grid-area: menu;}
+.item3 {grid-area: main;}
+.item4 {grid-area: right;}
+.item5 {grid-area: footer;}
+.container {
+    display: grid;
+    grid-template-areas:
+    "header header header header header header"
+    "menu main main mian main right"
+    "menu footer footer footer footer footer";
+}
+
+/*CSS Grid Items - Alignment*/
+/*justify-self Property*/
+.item1 {justify-self: right;}
+.item2 {justify-self: center;}
+
+/*align-self Property*/
+.item1 {align-self: start;}
+.item2 {align-self: center;}
+
+/*CSS Grid Items - Order*/
+/*Set the Visual Order of the Grid Items*/
+.item1 {order: 3;}
+.item2 {order: 6;}
+.item3 {order: 1;}
+.item4 {order: 2;}
+.item5 {order: 4;}
+.item6 {order: 5;}

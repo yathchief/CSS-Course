@@ -1,0 +1,52 @@
+/*CSS Reference*/
+/*
+
+At-rule----------Description
+@supports	     Used to test whether a browser supports a CSS feature
+*/
+
+/*CSS @supports Rule*/
+/*Example: Using @supports with grid and flex*/
+.container {
+    float: left;
+    width: 100%;
+}
+@supports (display: flex) {
+    .container {
+        display: flex;
+    }
+}
+
+/*if the browser supports display: grid, the CSS inside the @supports rule will be applied. If not, the .container class outside the @supports rule will be applied*/
+.container {
+    display: table;
+    width: 90%;
+    background-color: red;
+    padding: 10px;
+}
+@supports (display: grid) {
+    .container {
+        display: grid;
+        grid: auto;
+        grid-gap: 10px;
+        background-color: green;
+        padding: 10px;
+    }
+}
+
+/*Negating with not*/
+@supports not (display: grid) {
+    .warning {
+        background-color: pink;
+        padding: 10px;
+        border: 1px solid red;
+    }
+}
+
+/*Combining Conditions*/
+@supports (display: grid) and (gap: 10px) {
+    .container {
+        display: grid;
+        gap: 10px;
+    }
+}
